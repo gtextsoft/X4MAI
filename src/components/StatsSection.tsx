@@ -24,10 +24,9 @@ const StatsSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left Column */}
           <div>
-            <h2 className="text-4xl sm:text-5xl font-bold text-primary-green-dark mb-6 leading-tight font-headline">
+            <h2 className="grid text-4xl max-w-3xl sm:text-5xl font-bold text-primary-green-dark mb-6 leading-tight font-headline">
               The Best Fit for Your
-              <br />
-              <span className="text-primary-green">Unique Business Needs</span>
+              <span className="text-primary-green ml-2">Unique Business Needs</span>
             </h2>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed font-paragraph">
               Join thousands of organizations that have transformed their operations with x4m-aOS. 

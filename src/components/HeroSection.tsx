@@ -21,16 +21,16 @@ const HeroSection = () => {
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px]" style={{backgroundImage: 'linear-gradient(to top right, var(--primary-green) 0%, transparent 60%, transparent 100%)', opacity: 0.08}}></div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18 sm:py-24">
-        <div className="grid grid-cols-1 items-center justify-center justify-items-center text-center">
+        <div className="grid grid-cols-1 items-center justify-center justify-items-center sm:text-center">
           {/* Welcome Message */}
           <div className="mb-8">
-            <p className="text-sm bg-white border border-primary-green rounded-full px-4 py-2 bg-light-green font-semibold text-primary-green uppercase tracking-wider">
+            <p className="text-[12px] sm:text-sm text-center bg-white border border-primary-green rounded-full px-4 py-2 bg-light-green font-semibold text-primary-green uppercase tracking-wider">
               WELCOME TO X4M-AOS - POWERING YOUR AI TRANSFORMATION
             </p>
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-5xl max-w-4xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold mb-8 leading-tight tracking-tight font-headline" style={{color: 'var(--primary-green-black)'}}>
+          <h1 className="!text-4xl sm:text-6xl max-w-4xl md:text-7xl lg:text-8xl font-semibold mb-8 leading-tight tracking-tight font-headline" style={{color: 'var(--primary-green-black)'}}>
             End AI Chaos. Ensure Every Decision is Aligned, Auditable, and True.
           </h1>
 
@@ -87,16 +87,16 @@ const HeroSection = () => {
       </div>
 
       {/* Corner decorative elements */}
-      <div className="absolute top-8 left-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center">
+      <div className="absolute top-8 left-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center opacity-25 sm:opacity-100">
         <div className="w-3 h-3 bg-accent-green rounded-full"></div>
       </div>
-      <div className="absolute top-8 right-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center">
+      <div className="absolute top-8 right-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center opacity-25 sm:opacity-100">
         <div className="w-3 h-3 bg-primary-green rounded-full"></div>
       </div>
-      <div className="absolute bottom-8 left-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center">
+      <div className="absolute bottom-8 left-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center opacity-25 sm:opacity-100">
         <div className="w-3 h-3 bg-primary-green rounded-full"></div>
       </div>
-      <div className="absolute bottom-8 right-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center">
+      <div className="absolute bottom-8 right-8 w-12 h-12 border border-primary-green rounded-lg flex items-center justify-center opacity-25 sm:opacity-100">
         <div className="w-3 h-3 bg-accent-green rounded-full"></div>
       </div>
     </section>

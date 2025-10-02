@@ -34,7 +34,7 @@ function App() {
       
       {/* Final CTA Section */}
       <section id="waitlist" className="py-20 bg-gradient-to-br from-light-green via-white to-light-green" style={{backgroundImage: 'linear-gradient(to bottom right, var(--light-green) 0%, white 50%, var(--light-green) 100%)'}}>
-        <div className="max-w-4xl mx-auto px-4 text-center">
+        <div className="max-w-4xl mx-auto px-4 sm:text-center">
           <h2 className="text-4xl font-bold text-primary-green-dark mb-6 font-headline">
             Ready to Transform Your AI Operations?
           </h2>
