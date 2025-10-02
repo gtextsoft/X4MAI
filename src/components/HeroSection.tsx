@@ -1,4 +1,4 @@
-import React from "react";
+
 
 const HeroSection = () => {
   const scrollToWaitlist = () => {
@@ -49,12 +49,12 @@ const HeroSection = () => {
                 backgroundColor: 'var(--primary-green-darker)',
                 border: '1px solid var(--primary-green-dark)'
               }}
-              onMouseEnter={(e) => {
-                e.target.style.backgroundColor = 'var(--primary-green-dark)';
-              }}
-              onMouseLeave={(e) => {
-                e.target.style.backgroundColor = 'var(--primary-green-darker)';
-              }}
+              // onMouseEnter={(e) => {
+              //   e.target.style.backgroundColor = 'var(--primary-green-dark)';
+              // }}
+              // onMouseLeave={(e) => {
+              //   e.target.style.backgroundColor = 'var(--primary-green-darker)';
+              // }}
             >
               Join the Waitlist for Governed AI
             </button>
